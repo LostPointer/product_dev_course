@@ -213,6 +213,8 @@ Response (binary, little-endian):
 
 ## 7. Сравнение: апгрейд Himoto vs покупка HSP Flying Fish 1 (drift)
 
+> Для HSP 94123 с Mini FSESC4.20 и QuicRun 17.5T см. [текущую комплектацию](hsp_94123.md). Для этой связки выбран LiPo 3S.
+
 ### Варианты
 
 HSP Flying Fish 1 (94123) — дрифт-платформа 1:10, 4WD, шасси с алюминиевой рамой,
